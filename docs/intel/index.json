@@ -1,10 +1,124 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-03T23:57:26.461484+00:00",
+  "generated_at": "2026-12-04T13:17:52.966610+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 40,
+  "item_count": 33,
   "items": [
+    {
+      "id": "adf0b6f582fe9eb0",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openssl-encrypt] openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "summary": "",
+      "published": "2026-12-03T22:59:52.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7b951c195f47ef55",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "summary": "",
+      "published": "2026-08-17T12:32:21.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-q9f6-q6m5-f5h2",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b1be1e1bee5c4059",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[hermes-agent] Hermes Agent shell.exec bypasses the pre-execution security scanner",
+      "summary": "",
+      "published": "2026-07-04T12:30:28.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-5p65-6hm5-c89p",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e675d1899dfd9291",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openssl_encrypt] openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "summary": "",
+      "published": "2026-12-03T22:52:57.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4fa16a76a79f5bdf",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "summary": "",
+      "published": "2026-08-17T12:32:21.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-pj8r-rv9w-cfg8",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "19d9d5aea1dfdbc9",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[agenta] Agenta: SQL injection in tracing full-text content filter",
+      "summary": "",
+      "published": "2026-12-03T17:59:37.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "f9c2f72264955283",
       "source": "github-advisory-pip",
@@ -234,17 +348,17 @@
       }
     },
     {
-      "id": "e36c1adffbb770b6",
-      "source": "github-advisory-pip",
+      "id": "d5e5e12d89458e81",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[magique-ai] Malicious code in magique-ai (PyPI)",
+      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
       "summary": "",
-      "published": "2026-12-02T21:04:40.000Z",
+      "published": "2026-12-04T00:14:09.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc",
+      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -253,17 +367,17 @@
       }
     },
     {
-      "id": "ac4172da7a906f82",
-      "source": "github-advisory-pip",
+      "id": "ad3f3830cfc029f5",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[magique] Malicious code in magique (PyPI)",
+      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
       "summary": "",
-      "published": "2026-12-02T20:48:19.000Z",
+      "published": "2026-12-04T00:05:04.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34",
+      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -272,17 +386,17 @@
       }
     },
     {
-      "id": "8abc51afca05623b",
-      "source": "github-advisory-pip",
+      "id": "0caefdb80ff1dee3",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[open-webui] Open WebUI lacks authentication for the `api/v1/utils/pdf` endpoint",
+      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
       "summary": "",
-      "published": "2025-03-20T12:32:47.000Z",
+      "published": "2026-12-04T00:02:36.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-9vf8-xgwm-97r8",
+      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -291,17 +405,55 @@
       }
     },
     {
-      "id": "de186d552c60a818",
-      "source": "github-advisory-pip",
+      "id": "f5ab47c46d2a0e5c",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[asyncssh] AsyncSSH `AuthorizedKeysFile %u` path traversal allows attacker-selected authorized keys to authenticate a traversal username",
+      "title": "[dompurify] DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
       "summary": "",
-      "published": "2026-05-27T21:35:06.000Z",
+      "published": "2026-12-03T23:56:52.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-g794-3fmp-753h",
+      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "822e376378083c50",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[dompurify] DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "summary": "",
+      "published": "2026-12-03T18:07:54.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "22b796f208263a78",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[dompurify] Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "summary": "",
+      "published": "2026-12-01T15:31:23.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -473,299 +625,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ecc056e48b324fd0",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[tar] node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-      "summary": "",
-      "published": "2026-12-02T18:28:28.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "2de5ad5a05290bd8",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@n8n/task-runner] n8n has a Sandbox Escape in its JavaScript Task Runner",
-      "summary": "",
-      "published": "2026-02-25T21:23:15.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-jjpj-p2wh-qf23",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7902802a07ee0175",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[n8n-workflow] n8n: Expression Sandbox Escape Leads to RCE",
-      "summary": "",
-      "published": "2026-02-25T22:05:09.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-vpcf-gvg4-6qwr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "7491f4ed208f9ac8",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[n8n-nodes-base] n8n has Potential Remote Code Execution via Merge Node",
-      "summary": "",
-      "published": "2026-02-25T21:23:30.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-wxx7-mcgf-j869",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "25857c7fd4cce304",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[music-metadata] music-metadata: ID3v2 tag size not validated before allocation, causing memory exhaustion DoS",
-      "summary": "",
-      "published": "2026-10-08T19:43:17.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-jjpr-9cvf-cq55",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "0e32d583271db675",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Lightning Context Parallel",
-      "summary": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream. We present Lightning Context Parallel (LCP), which fuses this com",
-      "published": "2026-12-02T18:59:56Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.DC"
-      ],
-      "url": "https://arxiv.org/abs/2612.04363v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "77a92f1117988316",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVers",
-      "published": "2026-12-02T18:59:55Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.RO"
-      ],
-      "url": "https://arxiv.org/abs/2612.04362v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d32ca773a075cdde",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-condit",
-      "published": "2026-12-02T18:59:51Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.RO"
-      ],
-      "url": "https://arxiv.org/abs/2612.04360v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a38c11b34d360265",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning ",
-      "published": "2026-12-02T18:55:16Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "url": "https://arxiv.org/abs/2612.04338v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c9573c02a5465203",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET",
-      "summary": "Quantitative positron emission tomography (PET) requires attenuation correction, which in clinical practice relies on a computed tomography (CT) scan that adds radiation dose and must be converted to 511 keV. In plastic scintillators, Compton scattering is the dominant interaction at 511 keV, and inter-detector scatter events (DS-Coincidences), conventionally suppressed as noise, make up an estimated 50% of the detected prompt coincidences in the Modular Jagiellonian PET scanner. Those photons t",
-      "published": "2026-12-02T18:49:25Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "physics.med-ph"
-      ],
-      "url": "https://arxiv.org/abs/2612.04326v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ec34dfa240125c39",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-      "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy. We find that what a judge sees can change the construct it measures. When the stated answer is visible, a ques",
-      "published": "2026-12-02T18:47:52Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.04322v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "06dd4010091be31d",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Generative Curriculum Learning",
-      "summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative curriculum methods to confirm the inconsistency. We find, for example, that a method that helps by 6 percentage points (pp) on one corpus hurts by the same amount on another, and only uniform sampling is",
-      "published": "2026-12-02T18:46:04Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.04319v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b894d52196256f1e",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
-      "summary": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit Agency: a generative-AI system quietly steers conceptual production while creators' confidence in the outcome rises above what independent experts grant it. In an illustrative experiment (\"Move 78\"; 23 entrants, 14 complete",
-      "published": "2026-12-02T18:41:52Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CY",
-        "cs.AI"
-      ],
-      "url": "https://arxiv.org/abs/2612.04312v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "947eb9a9e907061f",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Untangling binary star systems with single-epoch APOGEE spectra",
-      "summary": "The third Gaia data release provides $\\sim$440,000 non-single-star (NSS) solutions -- astrometric, spectroscopic (SB1, SB2), and eclipsing -- the largest homogeneous ensemble of binary orbits to date. Yet most characterise their systems only incompletely: astrometric orbits constrain the photocentre rather than the components, and the limited resolution and optical bandpass of Gaia's RVS mean double-lined systems may be catalogued as single-lined. In both cases, the components' flux ratio and ef",
-      "published": "2026-12-02T18:41:28Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "astro-ph.SR",
-        "astro-ph.GA"
-      ],
-      "url": "https://arxiv.org/abs/2612.04310v1",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "24d5a64470d5956f",
-      "source": "arxiv-ai-security",
-      "category": "research",
-      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-      "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface. In this paper, we systematically study how the attack surface affects success by delivering the same attack through different surfaces of an agent. We f",
-      "published": "2026-12-02T18:40:59Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "url": "https://arxiv.org/abs/2612.04309v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
