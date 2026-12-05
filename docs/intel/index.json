@@ -1,22 +1,22 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-04T13:17:52.966610+00:00",
+  "generated_at": "2026-12-05T06:18:35.054199+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 33,
+  "item_count": 26,
   "items": [
     {
-      "id": "adf0b6f582fe9eb0",
+      "id": "18bc6359c0988dbf",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[openssl-encrypt] openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "title": "[filelock] filelock: Read-only local account can stall strict lock acquisition on Windows",
       "summary": "",
-      "published": "2026-12-03T22:59:52.000Z",
+      "published": "2026-12-04T22:52:20.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+      "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -25,17 +25,17 @@
       }
     },
     {
-      "id": "7b951c195f47ef55",
+      "id": "9768bd076be9bdff",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+      "title": "[filelock] filelock: Shared-directory entries delay read-write locks beyond timeout",
       "summary": "",
-      "published": "2026-08-17T12:32:21.000Z",
+      "published": "2026-12-04T22:51:58.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-q9f6-q6m5-f5h2",
+      "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -44,17 +44,17 @@
       }
     },
     {
-      "id": "b1be1e1bee5c4059",
+      "id": "6441cdc09e0588af",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[hermes-agent] Hermes Agent shell.exec bypasses the pre-execution security scanner",
+      "title": "[filelock] filelock: Planted Windows path prevents private soft-lock recovery",
       "summary": "",
-      "published": "2026-07-04T12:30:28.000Z",
+      "published": "2026-12-04T22:51:31.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5p65-6hm5-c89p",
+      "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -63,17 +63,17 @@
       }
     },
     {
-      "id": "e675d1899dfd9291",
+      "id": "5657850103310204",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[openssl_encrypt] openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "title": "[filelock] filelock: Readable database oplock delays async cancellation on Windows",
       "summary": "",
-      "published": "2026-12-03T22:52:57.000Z",
+      "published": "2026-12-04T22:51:01.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+      "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -82,17 +82,17 @@
       }
     },
     {
-      "id": "4fa16a76a79f5bdf",
+      "id": "ab3f73a0a73125ff",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[openssl-encrypt] Duplicate Advisory: openssl-encrypt sequential XOR cancels the last key-derivation stage",
+      "title": "[filelock] filelock: Linux overflow UID can admit attacker-owned lock trees",
       "summary": "",
-      "published": "2026-08-17T12:32:21.000Z",
+      "published": "2026-12-04T22:50:36.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-pj8r-rv9w-cfg8",
+      "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -101,17 +101,17 @@
       }
     },
     {
-      "id": "19d9d5aea1dfdbc9",
+      "id": "8faaf03b81dc349d",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[agenta] Agenta: SQL injection in tracing full-text content filter",
+      "title": "[filelock] filelock: Strict soft lock can chmod unrelated directory",
       "summary": "",
-      "published": "2026-12-03T17:59:37.000Z",
+      "published": "2026-12-04T22:50:04.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+      "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -120,17 +120,17 @@
       }
     },
     {
-      "id": "f9c2f72264955283",
+      "id": "05e70ddf7c33e641",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+      "title": "[filelock] filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
       "summary": "",
-      "published": "2026-12-03T02:41:48.000Z",
+      "published": "2026-12-04T22:44:03.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv",
+      "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -139,17 +139,17 @@
       }
     },
     {
-      "id": "ff646f04f4354822",
+      "id": "b97665c556ddaa05",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[lxml-html-clean] lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+      "title": "[filelock] filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
       "summary": "",
-      "published": "2026-12-03T02:40:18.000Z",
+      "published": "2026-12-04T22:43:14.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj",
+      "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -158,17 +158,17 @@
       }
     },
     {
-      "id": "1302d55d4a023fe4",
+      "id": "bb35767f567e0358",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[fickling] Fickling safety checks can miss dangerous standard-library imports",
+      "title": "[filelock] filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
       "summary": "",
-      "published": "2026-12-03T02:37:49.000Z",
+      "published": "2026-12-04T22:42:51.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
+      "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -177,17 +177,17 @@
       }
     },
     {
-      "id": "2050eacfa696c68b",
+      "id": "e98f14ca4a085f7d",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[fickling] Duplicate Advisory: Fickling safety checks can miss dangerous standard-library imports",
+      "title": "[filelock] filelock: SoftFileLock recovery can admit two holders through a live break name",
       "summary": "",
-      "published": "2026-07-04T15:30:23.000Z",
+      "published": "2026-12-04T22:42:12.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-v8cr-9jrc-fwf9",
+      "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -196,17 +196,17 @@
       }
     },
     {
-      "id": "bb0c4b3ce11d41a0",
+      "id": "ef36f31b2d06dbb5",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[termux-sync] termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+      "title": "[filelock] filelock: ReadWriteLock write holds overlap after WAL header race",
       "summary": "",
-      "published": "2026-12-03T02:36:05.000Z",
+      "published": "2026-12-04T22:41:08.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g",
+      "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -215,17 +215,17 @@
       }
     },
     {
-      "id": "0a0bfeacab6e5693",
+      "id": "bd9c760e32105944",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[kicad-mcp-pro] KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
+      "title": "[filelock] filelock: SoftReadWriteLock timeout overrun on growing generation log",
       "summary": "",
-      "published": "2026-12-03T02:28:48.000Z",
+      "published": "2026-12-04T22:40:47.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-wfmg-598x-58c5",
+      "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -234,17 +234,17 @@
       }
     },
     {
-      "id": "841b3dc052b55cc2",
+      "id": "0eeea6b7eadfb00a",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[fickling] Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "title": "[filelock] filelock: ReadWriteLock write holds overlap on read-only SQLite header",
       "summary": "",
-      "published": "2026-12-03T00:34:32.000Z",
+      "published": "2026-12-04T22:40:23.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cffv-grgg-g429",
+      "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -253,17 +253,17 @@
       }
     },
     {
-      "id": "d87b57e576369b5e",
+      "id": "c2750c17ed5ab155",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[autogen] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+      "title": "[filelock] filelock: Soft locks admit overlapping holders with a foreign procfs mount",
       "summary": "",
-      "published": "2026-12-02T23:55:12.000Z",
+      "published": "2026-12-04T22:39:17.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+      "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -272,17 +272,17 @@
       }
     },
     {
-      "id": "7a45191a1f1239c8",
+      "id": "4656305eed9964f0",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[ag2] AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+      "title": "[filelock] filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
       "summary": "",
-      "published": "2026-12-02T23:55:12.000Z",
+      "published": "2026-12-04T22:38:32.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+      "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -291,17 +291,17 @@
       }
     },
     {
-      "id": "e9695fa8d14f5da6",
+      "id": "a82f4ff949931651",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[fickling] Duplicate Advisory: Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "title": "[filelock] filelock: Temporary-directory exhaustion can expose files through strict lock publication",
       "summary": "",
-      "published": "2026-07-04T15:30:23.000Z",
+      "published": "2026-12-04T22:22:32.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-mgx3-9w7v-8674",
+      "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -310,17 +310,17 @@
       }
     },
     {
-      "id": "e036689f97431135",
+      "id": "821412784cce0590",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[bbot] BBOT workflow downloads can write outside of the configured output directory",
+      "title": "[filelock] filelock: Read-only oplock can hold strict lock acquisition past its timeout",
       "summary": "",
-      "published": "2026-12-02T21:11:20.000Z",
+      "published": "2026-12-04T22:22:02.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-h359-45mw-f872",
+      "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -329,17 +329,17 @@
       }
     },
     {
-      "id": "1107272187281d67",
+      "id": "a2dd138ab52fcc5e",
       "source": "github-advisory-pip",
       "category": "software-advisory",
-      "title": "[mrbios] Malicious code in mrbios (PyPI)",
+      "title": "[filelock] filelock: Writable strict sentinel can admit a soft lock beside its holder",
       "summary": "",
-      "published": "2026-12-02T21:05:44.000Z",
+      "published": "2026-12-04T22:21:35.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f",
+      "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +348,55 @@
       }
     },
     {
-      "id": "d5e5e12d89458e81",
+      "id": "2e9b21f19509e893",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[filelock] filelock: Failed async release can unlock under a later holder",
+      "summary": "",
+      "published": "2026-12-04T22:21:11.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "fc850c173afcf8f4",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[filelock] filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "summary": "",
+      "published": "2026-12-04T22:20:30.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "66b5068788fa8691",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[cross-spawn] cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "title": "[tar] node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
       "summary": "",
-      "published": "2026-12-04T00:14:09.000Z",
+      "published": "2026-12-05T00:16:01.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +405,17 @@
       }
     },
     {
-      "id": "ad3f3830cfc029f5",
+      "id": "0ae2610dd76afb2a",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[mongoose] Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+      "title": "[@intlify/shared] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
       "summary": "",
-      "published": "2026-12-04T00:05:04.000Z",
+      "published": "2026-12-04T22:15:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -386,17 +424,17 @@
       }
     },
     {
-      "id": "0caefdb80ff1dee3",
+      "id": "d9a37daa859550bb",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[mongoose] Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+      "title": "[@intlify/vue-i18n-core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
       "summary": "",
-      "published": "2026-12-04T00:02:36.000Z",
+      "published": "2026-12-04T22:15:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -405,17 +443,17 @@
       }
     },
     {
-      "id": "f5ab47c46d2a0e5c",
+      "id": "d161021f9462de01",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[dompurify] DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+      "title": "[@intlify/core] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
       "summary": "",
-      "published": "2026-12-03T23:56:52.000Z",
+      "published": "2026-12-04T22:15:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -424,17 +462,17 @@
       }
     },
     {
-      "id": "822e376378083c50",
+      "id": "5b8854785f0b5d0c",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[dompurify] DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "title": "[@intlify/core-base] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
       "summary": "",
-      "published": "2026-12-03T18:07:54.000Z",
+      "published": "2026-12-04T22:15:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -443,188 +481,17 @@
       }
     },
     {
-      "id": "22b796f208263a78",
+      "id": "252a31b2741efdda",
       "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[dompurify] Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+      "title": "[petite-vue-i18n] Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
       "summary": "",
-      "published": "2026-12-01T15:31:23.000Z",
+      "published": "2026-12-04T22:15:28.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-94h2-9755-qfgp",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "fe479e4156578068",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[websocket-driver] websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
-      "summary": "",
-      "published": "2026-12-03T02:45:03.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ed42c956063d1801",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@theia/request] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-      "summary": "",
-      "published": "2026-12-03T01:14:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "373177e29f13716d",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@theia/core] Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-      "summary": "",
-      "published": "2026-12-03T01:14:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "786f7306ed6e3190",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@theia/terminal] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-      "summary": "",
-      "published": "2026-12-03T01:03:58.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "206b52b310e66a5c",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@theia/core] Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-      "summary": "",
-      "published": "2026-12-03T01:03:58.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "ec681ceb0f3a2042",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[mongoose] Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
-      "summary": "",
-      "published": "2026-12-03T00:29:57.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "03b75cb1d534c452",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@waline/client] Waline: UserList stored XSS via unescaped commenter fields",
-      "summary": "",
-      "published": "2026-12-02T22:34:40.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "08ee0ac78467c134",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@convex-dev/auth] Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-      "summary": "",
-      "published": "2026-12-02T21:14:18.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "44772468e0b24b2e",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[tar] node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
-      "summary": "",
-      "published": "2026-12-02T18:33:13.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
+      "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
