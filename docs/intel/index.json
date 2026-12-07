@@ -1,9 +1,9 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-06T06:01:19.707144+00:00",
+  "generated_at": "2026-12-07T06:31:00.993414+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 26,
+  "item_count": 36,
   "items": [
     {
       "id": "18bc6359c0988dbf",
@@ -492,6 +492,201 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "831bf5d612f4ddc3",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
+      "published": "2026-12-04T18:59:52Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "url": "https://arxiv.org/abs/2612.07983v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bbb88a9b078640fd",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+      "summary": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifes",
+      "published": "2026-12-04T18:58:17Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.07974v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "303a2158827edde5",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Invariant subspaces for operators with compact imaginary part",
+      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the pr",
+      "published": "2026-12-04T18:42:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.07946v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f04690dd8138f267",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardize",
+      "published": "2026-12-04T18:41:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.07943v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "230ad180da0b193c",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
+      "summary": "AI systems warn users that they can make mistakes, yet little evidence establishes how the information conveyed by these disclaimers affects reliance on AI advice. In this paper, we ask whether a disclaimer's wording and its first- vs. third-person presentation affect users' agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in users' independent judgment that follows biased AI assistance. We conducted an online experiment (N = 266) in which participants judged",
+      "published": "2026-12-04T18:38:51Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.HC"
+      ],
+      "url": "https://arxiv.org/abs/2612.07938v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a55bd0c989fa074b",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reliable identity cue available in these regimes. We present SAT, a training-free tracker that injects a",
+      "published": "2026-12-04T18:32:26Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2612.07930v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "48a41cf3faa0d853",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
+      "summary": "Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging noisy versions of these statistics into $F$. This plug-in estimator, however, can be severely biased. We show that an unbiased estimator can often be obtained by plugging the noisy statistics into a function $\\widehat{F}$ constructed by applying a sequence of univariate debiasing operators to $F$. This allows unbiased estimators for complex functions to be derived from simple univariate d",
+      "published": "2026-12-04T18:31:55Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2612.07928v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f35431762094cefe",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
+      "published": "2026-12-04T18:31:24Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.07926v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "909248e5cd9221e6",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Operators with compact imaginary part: A step further",
+      "summary": "By studying the properties of the self-adjoint operators obtained through the \\emph{Aronszajn and Smith invariant subspace procedure} for quasitriangular operators, non-trivial closed invariant subspaces for linear bounded operators $T$ on infinite dimensional, separable, complex Hilbert spaces $\\mathcal{H}$ with compact imaginary part $\\text{Im} T$ are studied in the spirit of \\cite{foias} answering, in particular, a question posed by Foiaş, Hamid, Onica and Pearcy regarding the assumption of $",
+      "published": "2026-12-04T18:27:38Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "math.FA"
+      ],
+      "url": "https://arxiv.org/abs/2612.07922v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "08faa4629f687580",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to re",
+      "published": "2026-12-04T18:24:57Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.07921v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
