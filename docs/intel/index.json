@@ -1,10 +1,143 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-10T13:15:54.152120+00:00",
+  "generated_at": "2026-12-11T13:53:14.045405+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 28,
+  "item_count": 32,
   "items": [
+    {
+      "id": "e5f2d4422bbf956c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[braintrust] Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "summary": "",
+      "published": "2026-12-11T00:36:09.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d75bd9967bd40823",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[bracex] Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "summary": "",
+      "published": "2026-12-11T00:33:22.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "75f95da6d88ecc5f",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[holocron-sync] Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "summary": "",
+      "published": "2026-12-11T00:31:35.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "a0234757df4fe947",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[holocron-sync] Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "summary": "",
+      "published": "2026-12-11T00:31:16.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "4cbd9c687584d772",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[holocron-sync] Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "summary": "",
+      "published": "2026-12-11T00:30:57.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "90689409922c02ca",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[bracex] Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "summary": "",
+      "published": "2026-12-11T00:29:07.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "429eb1b76a09c51c",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[bracex] Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "summary": "",
+      "published": "2026-12-11T00:28:31.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "c74df9d7f0d54aca",
       "source": "github-advisory-pip",
@@ -196,17 +329,17 @@
       }
     },
     {
-      "id": "72e39e1139da2b78",
-      "source": "github-advisory-pip",
+      "id": "08fab03cb5bc5e8b",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[django-cms] Django-cms page-add authorization bypass",
+      "title": "[@tinyhttp/res] tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
       "summary": "",
-      "published": "2026-12-09T00:36:50.000Z",
+      "published": "2026-12-11T00:38:47.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -215,17 +348,17 @@
       }
     },
     {
-      "id": "00af2fda9bc25e12",
-      "source": "github-advisory-pip",
+      "id": "545b8a94c734044e",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[django-cms] django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+      "title": "[@tinyhttp/send] tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
       "summary": "",
-      "published": "2026-12-09T00:34:22.000Z",
+      "published": "2026-12-11T00:37:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -234,17 +367,74 @@
       }
     },
     {
-      "id": "13e2f2c0f4897f0f",
-      "source": "github-advisory-pip",
+      "id": "4409ba04e7ec61f7",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[django-cms] Django CMS wizard permits cross-site page creation through an unvalidated parent",
+      "title": "[braintrust] Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
       "summary": "",
-      "published": "2026-12-08T23:48:56.000Z",
+      "published": "2026-12-11T00:35:49.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b330aa250f429d87",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@opena2a/aim-sdk] OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "summary": "",
+      "published": "2026-12-11T00:32:17.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "f5796f6928424b34",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[kanban] Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "summary": "",
+      "published": "2026-12-11T00:24:15.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "cc4326b310d1d63b",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[mongodb] MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "summary": "",
+      "published": "2026-12-10T23:11:32.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -416,120 +606,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a99d332f2f3168bf",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
-      "summary": "",
-      "published": "2026-12-09T22:46:27.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "881dbc976e752d9f",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
-      "summary": "",
-      "published": "2026-12-09T22:46:27.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "d504cebe1a243e94",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/directus9] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-      "summary": "",
-      "published": "2026-12-09T22:46:11.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "47e83bc7d698b49e",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@wbce-d9/api] d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-      "summary": "",
-      "published": "2026-12-09T22:46:11.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1b6bbec6191501ea",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-      "summary": "",
-      "published": "2026-12-09T22:41:41.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "86b11cf265c84819",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@circleci/mcp-server-circleci] CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "summary": "",
-      "published": "2026-12-09T22:41:15.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
