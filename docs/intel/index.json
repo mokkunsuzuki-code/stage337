@@ -1,9 +1,9 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-20T03:51:03.369667+00:00",
+  "generated_at": "2026-12-21T04:13:26.693143+00:00",
   "mode": "safe-metadata-only",
-  "item_count": 41,
+  "item_count": 51,
   "items": [
     {
       "id": "79724628b6bec58a",
@@ -781,6 +781,207 @@
         "News"
       ],
       "url": "https://owasp.org/news/owasp-unveils-strategic-plan-world-without-insecure-software",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "aaed5d339095ade9",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "summary": "Scientists increasingly rely on AI agents to write manuscripts and code. Yet the extent to which these agents influence how researchers plan their studies and analyze their data remains unclear. We combined observational analyses of a corpus spanning 2022 to 2026, comprising 1.4 million preprints across three major servers and over half a million peer reviews, with two experiments in which AI agents analyzed data and reviewed scientific papers. In 2026, we observed a surge in preregistration cla",
+      "published": "2026-12-18T17:16:15Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CY"
+      ],
+      "url": "https://arxiv.org/abs/2612.31175v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "10dc018100ce78f1",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file",
+      "published": "2026-12-18T17:12:45Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.31169v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "171345e46edd52d2",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation prices, put frontier large language models (LLMs) in the place of human traders, and train a small nego",
+      "published": "2026-12-18T17:11:48Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "econ.GN",
+        "cs.AI",
+        "cs.GT",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.31168v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d36326f0336a0aeb",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+      "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers",
+      "published": "2026-12-18T16:52:20Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.31144v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7ba5de5bfa911962",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+      "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, an",
+      "published": "2026-12-18T16:50:59Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "physics.chem-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.31142v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d340bc7600c2a58a",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+      "summary": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget.",
+      "published": "2026-12-18T16:48:57Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.31139v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "22405892c1378190",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
+      "summary": "Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of actions taken in different areas superpose, up to an interaction term with a computable certificate: whene",
+      "published": "2026-12-18T16:48:36Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "eess.SY"
+      ],
+      "url": "https://arxiv.org/abs/2612.31137v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "7866440419f5ea84",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "An Evaluation of Hot and Dry Compound Extremes in AI Climate Models",
+      "summary": "Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agriculture, and human health. Here, we provide a first look at their simulation in five AI climate models, as part of the first AI Model Intercomparison Project (AIMIP). We evaluate the simulated monthly frequencies in their raw form compared to observational products over the last 45 years, as well as after applying a simple bias corr",
+      "published": "2026-12-18T16:47:02Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "physics.ao-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.31133v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "b46de3dc1f98e55b",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "summary": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system ",
+      "published": "2026-12-18T16:44:57Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "url": "https://arxiv.org/abs/2612.31127v1",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "550bfdd7ce50142e",
+      "source": "arxiv-ai-security",
+      "category": "research",
+      "title": "SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance",
+      "summary": "SN 2026ahvu, discovered on 2026 November 2 in the barred spiral NGC 1433, is one of the nearest Type Ia supernovae of recent years, peaking near magnitude 12. I present five epochs of three-channel photometry obtained with a 50 mm Seestar S50 smart telescope from an urban site, calibrated against APASS comparison stars, and fit them with the SALT3 light-curve model. Despite the modest instrument, the fit recovers the time of B-band maximum to within about six hours of the professional result of ",
+      "published": "2026-12-18T16:44:34Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "astro-ph.HE",
+        "physics.pop-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.31125v1",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
