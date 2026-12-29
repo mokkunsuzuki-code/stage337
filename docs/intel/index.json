@@ -1,10 +1,124 @@
 {
   "stage": 336,
   "system": "Safe Live Intelligence Fetcher",
-  "generated_at": "2026-12-28T04:58:57.337603+00:00",
+  "generated_at": "2026-12-29T06:04:36.449169+00:00",
   "mode": "safe-metadata-only",
   "item_count": 59,
   "items": [
+    {
+      "id": "cda2cbe982251254",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-gravitino] Apache Gravitino has URL path injection via unencoded user-supplied identifiers",
+      "summary": "",
+      "published": "2026-07-13T12:35:01.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-p87c-hmgx-wg42",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8914b03d2706bf10",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[changedetection-io] ChangeDetection.io contains a protection bypass vulnerability",
+      "summary": "",
+      "published": "2026-04-01T21:30:30.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-x3f8-2w95-hw4m",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "ce081158beec1708",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-iotdb] Apache IoTDB has an Authentication Bypass by Spoofing vulnerability",
+      "summary": "",
+      "published": "2026-07-06T09:30:28.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-qx5v-jm63-wqfj",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d11f58eb6f5102ec",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-iotdb] Apache IoTDB has an Uncontrolled Resource Consumption vulnerability",
+      "summary": "",
+      "published": "2026-07-06T09:30:28.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-m38g-pffj-4hcr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "506da90f3f9bfbd6",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[apache-iotdb] Apache IoTDB uses uploaded Trigger JAR name to build a file path without sufficient validation",
+      "summary": "",
+      "published": "2026-07-06T09:30:28.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-rpg4-r93p-w6gg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e4de859e7244e730",
+      "source": "github-advisory-pip",
+      "category": "software-advisory",
+      "title": "[python-arango-async] python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "summary": "",
+      "published": "2026-12-28T19:07:13.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
     {
       "id": "30db7d4d1434dcbf",
       "source": "github-advisory-pip",
@@ -272,17 +386,17 @@
       }
     },
     {
-      "id": "4f43ed90126e3e74",
-      "source": "github-advisory-pip",
+      "id": "96763c51878cb222",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[snowflake-connector-python] Duplicate Advisory: Workload identity attestation generated before login host validation in Snowflake drivers",
+      "title": "[node-forge] Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
       "summary": "",
-      "published": "2026-09-08T18:31:52.000Z",
+      "published": "2026-12-28T21:49:22.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-fhj9-24fm-m53p",
+      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -291,17 +405,17 @@
       }
     },
     {
-      "id": "90de98b12a537270",
-      "source": "github-advisory-pip",
+      "id": "6ab7124147149bdb",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "title": "[node-forge] Forge: Host name check of forge.http ignores the names in subjectAltName",
       "summary": "",
-      "published": "2026-12-22T19:44:18.000Z",
+      "published": "2026-12-28T21:48:26.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -310,17 +424,17 @@
       }
     },
     {
-      "id": "ed30d9e8776b75ac",
-      "source": "github-advisory-pip",
+      "id": "6e9ffd40f02fc497",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+      "title": "[node-forge]  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
       "summary": "",
-      "published": "2026-12-22T19:43:09.000Z",
+      "published": "2026-12-28T21:29:37.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
+      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -329,17 +443,17 @@
       }
     },
     {
-      "id": "678ef6a61c13a5ec",
-      "source": "github-advisory-pip",
+      "id": "f7391459dc17d3dd",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[AbstractIntegratedModule] AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+      "title": "[node-forge] Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
       "summary": "",
-      "published": "2026-12-22T19:41:39.000Z",
+      "published": "2026-12-28T21:28:48.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
+      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -348,17 +462,17 @@
       }
     },
     {
-      "id": "bf2f2ffd74023552",
-      "source": "github-advisory-pip",
+      "id": "94b8682d35e35883",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[mcp-shell-server] mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "title": "[ghost] Ghost: Stored XSS via Embed Card Previews",
       "summary": "",
-      "published": "2026-12-22T19:41:25.000Z",
+      "published": "2026-10-07T20:43:05.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+      "url": "https://github.com/advisories/GHSA-69qc-f5m6-889c",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -367,17 +481,207 @@
       }
     },
     {
-      "id": "2d4d48ace5ddcb87",
-      "source": "github-advisory-pip",
+      "id": "4dd36596dd2c1ee1",
+      "source": "github-advisory-npm",
       "category": "software-advisory",
-      "title": "[suricata-update] suricata-update: rule archive path traversal allows arbitrary file write",
+      "title": "[ghost] Ghost: Remote Code Execution via Bookmark Card Images",
       "summary": "",
-      "published": "2026-12-22T19:37:16.000Z",
+      "published": "2026-10-07T20:43:08.000Z",
       "impact_scope": "metadata-only",
       "tags": [
         "severity"
       ],
-      "url": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2",
+      "url": "https://github.com/advisories/GHSA-788w-68h3-cvxp",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8995454921a2e884",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[vnu-jar] Validator has remote code execution in the checker service through request-supplied schemas",
+      "summary": "",
+      "published": "2026-12-28T20:30:37.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "bc9e00e0b5d37781",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[node-forge] Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "summary": "",
+      "published": "2026-12-28T20:08:10.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "0087aa9116d7db19",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[tapflow] Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "summary": "",
+      "published": "2026-12-28T19:09:33.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "8a66b45524a0abe4",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@tapflowio/relay] Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "summary": "",
+      "published": "2026-12-28T19:09:33.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "d4b3e963d3732d78",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@tapflowio/relay] Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "summary": "",
+      "published": "2026-12-28T18:43:56.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "99d5126e882acd35",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[tapflow] Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "summary": "",
+      "published": "2026-12-28T18:43:56.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "498e9369cadf4a54",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[tapflow] Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "summary": "",
+      "published": "2026-12-28T18:43:11.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "cf6041a1bd787369",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[@tapflowio/relay] Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "summary": "",
+      "published": "2026-12-28T18:43:11.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "262e5d05624b37ea",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[node-forge] Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "summary": "",
+      "published": "2026-12-28T18:16:54.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+      "safety_policy": {
+        "metadata_only": true,
+        "no_exploit_code": true,
+        "no_attack_prompt": true,
+        "no_payload_collection": true
+      }
+    },
+    {
+      "id": "e5a9f0ee8f91d5b1",
+      "source": "github-advisory-npm",
+      "category": "software-advisory",
+      "title": "[node-forge] Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "summary": "",
+      "published": "2026-12-28T17:00:10.000Z",
+      "impact_scope": "metadata-only",
+      "tags": [
+        "severity"
+      ],
+      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
@@ -435,310 +739,6 @@
         "severity"
       ],
       "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a199590bd437c2cc",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[flowise-components] Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
-      "summary": "",
-      "published": "2026-07-08T15:32:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "f437831b22503e19",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[flowise] Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
-      "summary": "",
-      "published": "2026-07-08T15:32:00.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "bf9f6b7ad53ce999",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@line/liff] line/liff: DOM-based cross-site scripting",
-      "summary": "",
-      "published": "2026-12-23T16:07:59.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "8f5826f7574232de",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[joi] joi: Prototype pollution via a `__proto__` language key in custom messages",
-      "summary": "",
-      "published": "2026-09-08T20:55:58.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6w3j-5fw6-r9vr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "878f4f4f4aee8fca",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[mongoose] Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-      "summary": "",
-      "published": "2026-12-09T23:02:46.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "faf9bbf8285080c8",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[plist] plist has uncontrolled recursion in its binary property-list parser",
-      "summary": "",
-      "published": "2026-11-06T21:31:32.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rwwr-mcmf-whxp",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "df1b9de26f665e8b",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[@actions/glob] @actions/glob globEscape is vulnerable to inefficient regular expression complexity",
-      "summary": "",
-      "published": "2025-06-09T21:30:51.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-2gwh-2hvc-7qgh",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "45f44d8c2c2c0619",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[npm-check-updates] npm-check-updates terminal escape sequence injection via unsanitized package and registry text",
-      "summary": "",
-      "published": "2026-08-10T21:32:09.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-xm8c-hvjf-c5q9",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "1192e705470100d1",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw : Workspace dotenv files could override provider credentials",
-      "summary": "",
-      "published": "2026-12-22T22:46:54.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "dbd363d217fe15b3",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw workspace .env loading permits provider credential injection",
-      "summary": "",
-      "published": "2026-07-08T18:31:37.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-rwrg-63c8-2784",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "4d8efeb6fd78866a",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw : OpenShell filesystem mutations could race path validation",
-      "summary": "",
-      "published": "2026-12-22T22:46:23.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c2d00e23674c2042",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw OpenShell file-system bridge contains TOCTOU races in local mirror operations",
-      "summary": "",
-      "published": "2026-09-26T03:30:28.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-6c5g-hrqv-57wr",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "b68b5410426299f2",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw: Group activation changes could omit owner authorization",
-      "summary": "",
-      "published": "2026-12-22T22:45:48.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "a97cb8b02a9fac87",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw group activation changes insufficiently restrict privileged policy updates",
-      "summary": "",
-      "published": "2026-09-26T03:30:28.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-hh5c-9248-jvc5",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "c3b8a2d40a9fc73b",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] OpenClaw : Cron tool could accept mixed-case command payloads",
-      "summary": "",
-      "published": "2026-12-22T22:45:16.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
-      "safety_policy": {
-        "metadata_only": true,
-        "no_exploit_code": true,
-        "no_attack_prompt": true,
-        "no_payload_collection": true
-      }
-    },
-    {
-      "id": "cc79401f048745f7",
-      "source": "github-advisory-npm",
-      "category": "software-advisory",
-      "title": "[openclaw] Duplicate Advisory: OpenClaw cron tool shell-execution guard can be bypassed with mixed-case payload kinds",
-      "summary": "",
-      "published": "2026-09-26T03:30:27.000Z",
-      "impact_scope": "metadata-only",
-      "tags": [
-        "severity"
-      ],
-      "url": "https://github.com/advisories/GHSA-mq3g-mch3-5cqc",
       "safety_policy": {
         "metadata_only": true,
         "no_exploit_code": true,
